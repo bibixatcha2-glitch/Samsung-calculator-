@@ -1,0 +1,6 @@
+{
+  "name": "samsung calculator",
+  "description": "Oddiy, ilmiy, matematik eslatmalar, konvertatsiya va ovozli hisob-kitoblar bilan ko'p funksiyali kalkulyator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

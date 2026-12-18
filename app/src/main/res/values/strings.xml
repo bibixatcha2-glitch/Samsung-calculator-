@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">samsung calculator</string>
+    <string name="mode_basic">Oddiy</string>
+    <string name="mode_scientific">Ilmiy</string>
+    <string name="mode_math_notes">Matematik eslatmalar</string>
+    <string name="mode_convert">Konvertatsiya</string>
+    <string name="history_title">Tarix</string>
+    <string name="history_clear">Tozalash</string>
+    <string name="history_empty">Hozircha hisob-kitoblar yo‘q</string>
+    <string name="copied_to_clipboard">Natija nusxalandi</string>
+    <string name="voice_calc_title">Ovozli hisob (Siri)</string>
+    <string name="install_banner_title">Ilovani asosiy ilova qilib o‘rnating</string>
+    <string name="install_banner_subtitle">Bosh ekranga qo‘shing yoki APK faylni yuklab oling</string>
+    <string name="install_banner_action">Yuklab olish</string>
+    <string name="cd_history_button">Tarixni ochish</string>
+    <string name="cd_mode_button">Rejimni almashtirish</string>
+    <string name="cd_voice_button">Ovozli hisob-kitob</string>
+    <string name="cd_backspace_button">Oxirgi belgini o‘chirish</string>
+    <string name="cd_battery_status">Batareya holati</string>
+</resources>

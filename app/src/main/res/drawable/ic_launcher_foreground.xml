@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Dark calculator body centered strictly inside 66dp safe zone (21..87) -->
+    <path
+        android:fillColor="#1C1C1E"
+        android:pathData="M39,24 L69,24 Q77,24 77,32 L77,76 Q77,84 69,84 L39,84 Q31,84 31,76 L31,32 Q31,24 39,24 Z" />
+
+    <!-- Gray calculator screen -->
+    <path
+        android:fillColor="#828286"
+        android:strokeColor="#AEAEB2"
+        android:strokeWidth="0.9"
+        android:pathData="M39.5,29.5 L68.5,29.5 Q71.5,29.5 71.5,32.5 L71.5,40.5 Q71.5,43.5 68.5,43.5 L39.5,43.5 Q36.5,43.5 36.5,40.5 L36.5,32.5 Q36.5,29.5 39.5,29.5 Z" />
+
+    <!-- Row 1 buttons -->
+    <path
+        android:fillColor="#E2E2E6"
+        android:pathData="M41.5,47.8 A4.2,4.2 0 1,0 41.5,56.2 A4.2,4.2 0 1,0 41.5,47.8 Z" />
+    <path
+        android:fillColor="#E2E2E6"
+        android:pathData="M54,47.8 A4.2,4.2 0 1,0 54,56.2 A4.2,4.2 0 1,0 54,47.8 Z" />
+    <path
+        android:fillColor="#FF9F0A"
+        android:pathData="M66.5,47.8 A4.2,4.2 0 1,0 66.5,56.2 A4.2,4.2 0 1,0 66.5,47.8 Z" />
+
+    <!-- Row 2 buttons -->
+    <path
+        android:fillColor="#E2E2E6"
+        android:pathData="M41.5,58.6 A4.2,4.2 0 1,0 41.5,67.0 A4.2,4.2 0 1,0 41.5,58.6 Z" />
+    <path
+        android:fillColor="#E2E2E6"
+        android:pathData="M54,58.6 A4.2,4.2 0 1,0 54,67.0 A4.2,4.2 0 1,0 54,58.6 Z" />
+    <path
+        android:fillColor="#FF9F0A"
+        android:pathData="M66.5,58.6 A4.2,4.2 0 1,0 66.5,67.0 A4.2,4.2 0 1,0 66.5,58.6 Z" />
+
+    <!-- Row 3 buttons -->
+    <path
+        android:fillColor="#E2E2E6"
+        android:pathData="M41.5,69.4 A4.2,4.2 0 1,0 41.5,77.8 A4.2,4.2 0 1,0 41.5,69.4 Z" />
+    <path
+        android:fillColor="#E2E2E6"
+        android:pathData="M54,69.4 A4.2,4.2 0 1,0 54,77.8 A4.2,4.2 0 1,0 54,69.4 Z" />
+    <path
+        android:fillColor="#FF9F0A"
+        android:pathData="M66.5,69.4 A4.2,4.2 0 1,0 66.5,77.8 A4.2,4.2 0 1,0 66.5,69.4 Z" />
+</vector>
